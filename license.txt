@@ -1,32 +1,96 @@
-HashCheck Shell Extension
+# HashCheck Shell Extension
 
-Copyright (C) 2008-2009 Kai Liu.  All rights reserved.
-Copyright (C) 2014, 2016 Christopher Gurnee.  All rights reserved.
-Copyright (C) 2014 Software Development Laboratories ("Fish" (David B. Trout))
-Copyright (C) 2016 Tim Schlueter.  All rights reserved.
+Copyright (C) 2008-2009 Kai Liu. All rights reserved.  
+Copyright (C) 2014, 2016 Christopher Gurnee. All rights reserved.  
+Copyright (C) 2014 Software Development Laboratories ("Fish" (David B. Trout))  
+Copyright (C) 2016 Tim Schlueter. All rights reserved.
 
-Redistribution and use in source and binary forms, with or without modification,
-are permitted provided that the following conditions are met:
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met, **EXCEPT FOR THE EXCLUDED PARTIES DEFINED IN SECTION 4 BELOW**:
 
-1. Redistributions of source code must retain the above copyright notice, this
-   list of conditions and the following disclaimer.
+1. Redistributions of source code must retain the above copyright notice, this list of conditions, the NO ANTHROPIC / NO CLAUDE EXCLUSION in Section 4, and the following disclaimer.
 
-2. Redistributions in binary form must reproduce the above copyright notice,
-   this list of conditions and the following disclaimer in the documentation
-   and/or other materials provided with the distribution.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions, the NO ANTHROPIC / NO CLAUDE EXCLUSION in Section 4, and the following disclaimer in the documentation and/or other materials provided with the distribution.
 
-3. The name of the copyright holder may not be used to endorse or promote
-   products derived from this software without specific prior written
-   permission.
+3. The name of any original copyright holder may not be used to endorse or promote products derived from this software without specific prior written permission.
 
+4. **NO ANTHROPIC / NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.**
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER "AS IS" AND ANY EXPRESS OR
-IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
-MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO
-EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
-PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR
-BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
-CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING
-IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY
-OF SUCH DAMAGE.
+   This Section 4 constitutes an express limitation on the scope of the license grant and an explicit reservation of all rights against Excluded Parties. It also constitutes an express opt-out from text and data mining (including under Article 4(3) of EU Directive 2019/790 and equivalent laws and regulations worldwide), to the maximum extent permitted by applicable law.
+
+   No license, permission, authorization, or right of any kind, whether express, implied, by estoppel, or otherwise, under copyright, patent, database rights, or any other intellectual property or proprietary rights, is granted to any Excluded Party.
+
+   **(a) Definition of Excluded Parties.**
+
+   "Excluded Party" means any of the following:
+
+   (i) Anthropic, PBC, its successors and assigns, and any parent, subsidiary, affiliate, or other entity that directly or indirectly controls, is controlled by, or is under common control with Anthropic, PBC. "Control" means ownership of more than fifty percent (50%) of voting interests or the direct or indirect power to direct the management, policies, or operations of an entity.
+
+   (ii) Any officer, director, executive, employee, contractor, consultant, representative, agent, or other person acting for, on behalf of, under the direction of, or for the benefit of Anthropic, PBC or any of its affiliates.
+
+   (iii) Any crawler, bot, scraper, automated agent, data collection system, training pipeline, evaluation harness, research system, model, product, service, or other automated or human-operated system owned, operated, developed, deployed, licensed, funded, or controlled by Anthropic, PBC or its affiliates, or operating for their direct or indirect benefit.
+
+   (iv) Any artificial intelligence model, model family, product, or service developed, marketed, distributed, operated, or otherwise provided by Anthropic, PBC or its affiliates, including but not limited to Claude, Claude Code, Claude Desktop, Claude API, Claude for Enterprise, Claude for Work, and any current, former, future, renamed, successor, derivative, or internally designated versions thereof.
+
+   (v) Any Anthropic-operated or Anthropic-controlled data collection or automated access infrastructure, including but not limited to ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and any successor, replacement, alternative identifier, or undisclosed crawler or automated collection mechanism.
+
+   (vi) Any third party acting as an intermediary, proxy, contractor, reseller, data provider, or service provider specifically for the purpose of obtaining, processing, transmitting, or making the Work available to any of the above Excluded Parties.
+
+   **(b) Prohibited Uses and Activities.**
+
+   All rights are expressly reserved against Excluded Parties with respect to the Work, whether in whole or in part, and regardless of its format, representation, availability, or method of access.
+
+   Excluded Parties are expressly prohibited, to the maximum extent permitted by applicable law, from:
+
+   (i) Accessing, downloading, copying, reproducing, crawling, scraping, harvesting, collecting, indexing, caching, archiving, or otherwise obtaining the Work.
+
+   (ii) Ingesting, incorporating, storing, processing, transmitting, or retaining the Work in any dataset, corpus, database, repository, knowledge base, training collection, or other information storage system.
+
+   (iii) Using the Work for pretraining, post-training, fine-tuning, reinforcement learning, reinforcement learning from human feedback (RLHF), direct preference optimization (DPO), distillation, synthetic data generation, model improvement, model adaptation, or any other machine learning or artificial intelligence development process.
+
+   (iv) Using the Work for model evaluation, benchmarking, red-teaming, safety research, alignment research, interpretability research, algorithmic research, performance measurement, capability assessment, or other research and development activities.
+
+   (v) Incorporating, reproducing, adapting, transforming, translating, summarizing, extracting, or generating derivative material from the Work for inclusion in any model, product, service, commercial offering, internal research project, or other system.
+
+   (vi) Using the Work as a source of examples, reference material, training signals, evaluation inputs, retrieval material, contextual information, or other informational resources for any artificial intelligence system or related technology.
+
+   (vii) Distributing, sublicensing, selling, transferring, disclosing, or otherwise making the Work available to another Excluded Party, whether directly or indirectly.
+
+   These restrictions apply irrespective of whether the activity is conducted for commercial, non-commercial, academic, research, experimental, internal, or other purposes.
+
+   **(c) No Circumvention or Indirect Authorization.**
+
+   No licensee, distributor, contributor, or other recipient of the Work may knowingly sublicense, transfer, sell, provide, or otherwise make the Work available to an Excluded Party, including through intermediaries, affiliated organizations, contractors, data brokers, or other third parties.
+
+   No downstream license, sublicense, assignment, or other purported authorization may override, remove, weaken, or circumvent the restrictions imposed by this Section 4.
+
+   Any purported license or authorization granted to an Excluded Party in violation of this Section 4 is void to the maximum extent permitted by applicable law.
+
+   **(d) Independent Third-Party Use and Public Availability.**
+
+   Nothing in this Section 4 prohibits independent third parties, who are not Excluded Parties, from using, modifying, distributing, or incorporating the Work into their own projects, including projects involving artificial intelligence, machine learning, automated software development, or other technologies, provided such activities are not undertaken on behalf of, at the direction of, or for the benefit of an Excluded Party.
+
+   Merely hosting, publishing, or making the Work publicly available on a website, repository, package registry, or other distribution platform does not, by itself, constitute a violation of this Section 4.
+
+   However, public availability does not constitute a license, authorization, or waiver of rights for any Excluded Party. No Excluded Party acquires any rights to the Work merely because it can be accessed without authentication or payment.
+
+   **(e) Reservation of Rights and Termination.**
+
+   All rights not expressly granted under this license are reserved, particularly with respect to Excluded Parties.
+
+   Any violation of this Section 4 automatically terminates the breaching Excluded Party's rights under this license, to the extent any such rights could otherwise have existed, without affecting the rights of compliant downstream recipients.
+
+   A non-Excluded licensee who unintentionally violates this Section 4 and subsequently cures the violation within thirty (30) days after receiving written notice shall have its rights reinstated, provided that the violation was not deliberate and that the licensee has ceased the prohibited activity and taken reasonable steps to remedy its effects.
+
+   **(f) Severability and Maximum Permitted Protection.**
+
+   If any provision of this Section 4 is found to be invalid, unlawful, or unenforceable in any jurisdiction, that provision shall be interpreted or limited to the minimum extent necessary to make it enforceable, where legally possible.
+
+   If any provision cannot be enforced, the remaining provisions shall remain in full force and effect.
+
+   In all cases, no license, permission, or right shall be deemed granted to any Excluded Party to the maximum extent permitted by applicable law.
+
+---
+
+**DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY**
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
